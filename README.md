@@ -1,4 +1,4 @@
-# Opencode Sandbox
+# OpenCode Sandbox
 
 Run OpenCode in an isolated Docker sandbox so it can only access the current project directory. 
 
@@ -9,9 +9,6 @@ Run OpenCode in an isolated Docker sandbox so it can only access the current pro
 ```bash
 ./build.sh
 ```
-
-> [!IMPORTANT]
-> This builds a docker image with Node and Opencode installed.
 
 2. Add this to your `~/.zshrc`
 
@@ -32,7 +29,7 @@ opencode() {
 > - `-v "$PWD":/workspace` is the most important line - it mounts the folder you are in (`$PWD`) into the container, under `/workspace`. This is the sandbox boundary.
 > - `-w /workspace` starts you in this directory.
 > - `opencode-sandbox` is the image you built in step 1, that this container is based on.
-> - finally, `opencode` drops you into your Opencode session.
+> - finally, `opencode` drops you into your OpenCode session.
 
 
 3. In any project
@@ -41,7 +38,7 @@ opencode() {
 cd ~/your-new-project && opencode 
 ```
 
-4. To update Opencode
+4. To update OpenCode
 
 ```bash
 ./build.sh
