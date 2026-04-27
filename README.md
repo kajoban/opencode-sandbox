@@ -32,7 +32,7 @@ opencode() {
 > - `-v "$PWD":/workspace` is the most important line - it mounts the folder you are in (`$PWD`) into the container, under `/workspace`. This is the sandbox boundary.
 > - `-w /workspace` starts you in this directory.
 > - `opencode-sandbox` is the image you built in step 1, that this container is based on.
-> - finally, `opencode` drops you into your open code session.
+> - finally, `opencode` drops you into your Opencode session.
 
 
 3. In any project
@@ -53,7 +53,7 @@ cd ~/your-new-project && opencode
 
 This is a personal project I built for myself to explore a safer CLI-based agent workflow. 
 
-I’m open-sourcing it in case it’s useful or interesting to others experimenting in the same space.
+I’m sharing it in case it’s useful or interesting to others experimenting in the same space.
 
 ## Why this exists
 
